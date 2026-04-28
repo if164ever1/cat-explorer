@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0b0c1a 0%, #1a1e2f 100%);
+  color: #f0e6d0;
+  line-height: 1.5;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 2rem;
+  padding: 2rem;
+  backdrop-filter: blur(3px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px #ffeaa7;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.api-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.nav-btn {
+  background: #2c2e3e;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #ddd;
+  letter-spacing: 1px;
+}
+
+.nav-btn.active {
+  background: #f5c542;
+  color: #1a1a2e;
+  box-shadow: 0 0 12px #f5c542;
+}
+
+.nav-btn:hover:not(.active) {
+  background: #3e405b;
+  transform: scale(1.02);
+}
+
+#content-area {
+  min-height: 400px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #1e1f2e;
+  border-radius: 1rem;
+  padding: 1.2rem;
+  transition: transform 0.2s;
+  border-left: 4px solid #f5c542;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: #2a2c3f;
+}
+
+.card img {
+  max-width: 100%;
+  border-radius: 0.75rem;
+  margin-bottom: 0.75rem;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: #f5c542;
+}
+
+.card p {
+  margin: 0.3rem 0;
+  font-size: 0.95rem;
+}
+
+.loading, .error {
+  text-align: center;
+  font-size: 1.3rem;
+  padding: 3rem;
+  background: rgba(0,0,0,0.5);
+  border-radius: 1rem;
+}
+
+.error {
+  color: #ff9e8f;
+  border-left: 4px solid #ff6b5b;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+  .nav-btn {
+    padding: 0.5rem 1.2rem;
+    font-size: 1rem;
+  }
+}
